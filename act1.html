@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACT2. CSS REPASO</title>
+
+    <!-- ESTILOS CSS MODERNOS -->
+    <style>
+        body {
+            cursor: url('olaa.png'), auto;
+            margin: 0;
+            padding: 0;
+            font-size: 16px;
+            color: #1C1C1C;
+            background-color: #baafc9;
+            background-image: url('https://www.w3schools.com/html/img_lights.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+
+font-family: "Kode Mono", monospace;
+  font-optical-sizing: auto;
+        }
+
+h1.titulo-formato {
+    text-align: center;          /* centrado */
+    font-weight: bold;           /* negritas */
+    font-style: italic;          /* cursiva */
+    text-decoration: underline;  /* subrayado */
+
+font-family: "Kode Mono", monospace;
+  font-optical-sizing: auto;
+    font-size: 42px;             /* más grande */
+    letter-spacing: 2px;         /* separación entre letras */
+    color: #4e3e63;              /* color base */
+    text-shadow: 3px 3px 8px rgba(0,0,0,0.4); /* sombra */
+    animation: brillo 3s infinite alternate;  /* animación */
+}
+
+@keyframes brillo {
+    0% { text-shadow: 0 0 10px #666f81; }
+    50% { text-shadow: 0 0 20px #313a8a; }
+    100% { text-shadow: 0 0 15px #8e8c9c; }
+}
+
+
+        /* ===== LISTAS ===== */
+        ol.lista-estilo, ul.lista-estilo {
+            padding-left: 40px;
+            font-size: 18px;
+            margin: 20px auto;
+            width: 60%;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        ol.lista-estilo li {
+            margin-bottom: 8px;
+            color: #1F618D;
+        }
+
+        ul.lista-estilo li {
+            margin-bottom: 6px;
+            color: #117A65;
+        }
+
+        /* ===== LISTA DE DEFINICIÓN ===== */
+        dl.lista-def {
+            width: 60%;
+            margin: 20px auto;
+            
+font-family: "Kode Mono", monospace;
+  font-optical-sizing: auto;
+            font-size: 17px;
+            color: #1C2833;
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 15px 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        dl.lista-def dt {
+            font-weight: bold;
+            color: #512E5F;
+            margin-top: 10px;
+        }
+
+        dl.lista-def dd {
+            margin-left: 20px;
+            margin-bottom: 10px;
+            color: #2E86C1;
+        }
+
+        /* ===== PÁRRAFOS ===== */
+        p.parrafo {
+            
+font-family: "Kode Mono", monospace;
+  font-optical-sizing: auto;
+            font-size: 16px;
+            line-height: 1.6;
+            margin: 12px auto;
+            padding: 10px 15px;
+            max-width: 80%;
+            border-radius: 10px;
+            background-color: rgba(255, 255, 255, 0.7);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        p.centro { text-align: center; }
+        p.izquierda { text-align: left; }
+        p.derecha { text-align: right; }
+        p.justificado { text-align: justify; }
+
+        /* ===== TABLAS ===== */
+        table.tabla-estilo, table.tabla-colores {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+
+font-family: "Kode Mono", monospace;
+  font-optical-sizing: auto;
+            font-size: 16px;
+            text-align: center;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        table.tabla-estilo th, table.tabla-colores th {
+            padding: 12px;
+            color: white;
+            background: linear-gradient(to right, #9174ac, #4e3e63);
+        }
+
+        table.tabla-estilo td {
+            padding: 10px;
+            background-color: #D5DBDB;
+            border-bottom: 1px solid #7F8C8D;
+            transition: background 0.3s;
+        }
+
+        table.tabla-estilo tr:nth-child(even) td {
+            background-color: #F2F4F4;
+        }
+
+        table.tabla-estilo td:hover {
+            background-color: #AED6F1;
+        }
+
+        table.tabla-colores td {
+            padding: 10px;
+            border: 1px solid #7D3C98;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        table.tabla-colores tr:nth-child(even) td {
+            background-color: rgba(230, 230, 250, 0.6);
+        }
+
+        table.tabla-colores tr:nth-child(odd) td {
+            background-color: rgba(216, 191, 216, 0.6);
+        }
+
+        table.tabla-colores td:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+        }
+
+        /* ===== IMÁGENES ===== */
+        .img-centrada {
+            display: block;
+            margin: 20px auto;
+            width: 150px;
+            transition: transform 0.5s, box-shadow 0.5s;
+            border-radius: 15px;
+        }
+
+        .img-centrada:hover {
+            transform: scale(1.2) rotate(5deg);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        @keyframes moverDerecha {
+            0% { transform: translateX(0); }
+            50% { transform: translateX(100px); }
+            100% { transform: translateX(0); }
+        }
+
+        .img-mover {
+            display: block;
+            margin: 20px auto;
+            width: 120px;
+            border-radius: 12px;
+            animation: moverDerecha 3s infinite alternate;
+        }
+
+        @keyframes moverArriba {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-80px); }
+            100% { transform: translateY(0); }
+        }
+
+        .img-mover-vertical {
+            display: block;
+            margin: 20px auto;
+            width: 100px;
+            border-radius: 12px;
+            animation: moverArriba 3s infinite alternate;
+        }
+
+        /* ===== ENLACES ===== */
+        a:link { color: #0000ff; text-decoration: none; }
+        a:visited { color: #800080; }
+        a:active { color: #ff0000; }
+        a:hover { color: #1E8449; text-decoration: underline; }
+
+        .imagen{ 
+            width: 300px;
+            margin: 20px auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .imagen:hover {
+            transform: scale(1.1);
+        }
+
+        .corazon{
+            width: 200px;
+            height: auto;
+            animation: latido 1s infinite;
+        }
+
+        @keyframes latido{
+            0% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+@import url('https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap');
+
+        .contenedor{
+            text-align: center;
+        }
+        .corazon{
+            position: relative;
+            animation: tamaño 4s infinite 2s ease-in-out alternate;
+        }
+@keyframes tamaño{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(0.5);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- TÍTULO -->
+    <h1 class="titulo-formato">ACT.2 CSS REPASO</h1>
+
+    <!-- LISTA ENUMERADA -->
+    <ol class="lista-estilo">
+        <li>Tomate</li>
+        <li>Cebolla</li>
+        <li>Lechuga</li>
+        <li>Pimienta</li>
+    </ol>
+
+    <!-- LISTA DESORDENADA -->
+    <ul class="lista-estilo">
+        <li>Manzana</li>
+        <li>Mango</li>
+        <li>Sandía</li>
+        <li>Melon</li>
+    </ul>
+
+    <!-- LISTA DE DEFINICIÓN -->
+    <dl class="lista-def">
+        <dt>Cocina</dt>
+        <dd>Pieza o sitio de la casa en el cual se guisa la comida.</dd>
+        <dt>Mesa</dt>
+        <dd>Mueble formado esencialmente por una superficie lisa sostenida.</dd>
+    </dl>
+
+    <!-- PÁRRAFOS -->
+    <p class="parrafo centro">Este es un párrafo centrado.</p>
+    <p class="parrafo izquierda">Este es un párrafo alineado a la izquierda.</p>
+    <p class="parrafo derecha">Este es un párrafo alineado a la derecha.</p>
+    <p class="parrafo justificado">Este es un párrafo justificado. El texto se distribuye uniformemente entre los márgenes.</p>
+
+    <!-- TABLA SIMPLE -->
+    <table class="tabla-estilo">
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Prepa</th>
+        </tr>
+        <tr>
+            <td>Yahir</td>
+            <td>17</td>
+            <td>Cbtis</td>
+        </tr>
+        <tr>
+            <td>Brissa</td>
+            <td>18</td>
+            <td>Prepa 16</td>
+        </tr>
+        <tr>
+            <td>Victor</td>
+            <td>17</td>
+            <td>Conalep</td>
+        </tr>
+    </table>
+
+    <!-- TABLA COLORES E IMÁGENES -->
+    <table class="tabla-colores">
+        <tr>
+            <th>Nombre</th>
+            <th>País</th>
+            <th>Imagen</th>
+        </tr>
+        <tr>
+            <td>NSQK</td>
+            <td>México</td>
+            <td><img src="nsqk.jpg" alt="NSQK" width="70"></td>
+        </tr>
+        <tr>
+            <td>Álvaro Díaz</td>
+            <td>Puerto Rico</td>
+            <td><img src="alvarodiaz.jpg" alt="Álvaro Díaz" width="70"></td>
+        </tr>
+        <tr>
+            <td>Rauw Alejandro</td>
+            <td>Puerto Rico</td>
+            <td><img src="rauwalejandro.jpg" alt="Rauw Alejandro" width="70"></td>
+        </tr>
+    </table>
+
+    <!-- IMÁGENES CON EFECTOS -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Flag_of_Mexico.svg" class="img-centrada">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Flag_of_Mexico.svg" class="img-mover">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Flag_of_Mexico.svg" class="img-mover-vertical">
+<br><br>
+<img class="imagen" src="nsqkteamo.jpg" alt="Descripción">
+<img src="corason.png" alt="corazon" class="corazon";
+<img class="corazon"src="nsqk.jpg" alt="gato" class="gato";
+
+</body>
+</html>
